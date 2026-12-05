@@ -1,0 +1,218 @@
+export const SYNONYMS_DATA = [
+  {
+    id: 's1',
+    pair: ['实施', '实行'],
+    pinyins: ['shí shī', 'shí xíng'],
+    hanViets: ['Thực thi', 'Thực hành'],
+    summary: 'Cả hai đều có nghĩa là "thực hiện, áp dụng", nhưng khác nhau ở mức độ cụ thể của tân ngữ.',
+    comparison: [
+      {
+        word: '实施',
+        focus: 'Tân ngữ cụ thể, chi tiết (pháp luật, kế hoạch, dự án, phương án, biện pháp).',
+        collocations: ['实施计划', '实施法律', '实施方案', '实施手术'],
+        example: '新交通法规将于下个月正式实施。',
+      },
+      {
+        word: '实行',
+        focus: 'Tân ngữ trừu tượng, khái quát hơn (chế độ, chính sách, cải cách, nguyên tắc).',
+        collocations: ['实行改革', '实行制度', '实行政策', '实行民主'],
+        example: '这家公司从今年起实行弹性工作制度。',
+      },
+    ],
+    quiz: {
+      sentence: '为了提高办事效率，市政厅决定从下季度起正式_____“一网通办”改革制度。',
+      options: ['实施', '实行'],
+      answer: 1,
+      explanation: 'Tân ngữ là 改革制度 (chế độ cải cách - khái quát) → chọn 实行. Nếu là 具体方案 (phương án cụ thể) thì chọn 实施.',
+    },
+  },
+  {
+    id: 's2',
+    pair: ['反映', '反应'],
+    pinyins: ['fǎn yìng', 'fǎn yìng'],
+    hanViets: ['Phản ánh', 'Phản ứng'],
+    summary: 'Đồng âm 100% nhưng khác hoàn toàn chức năng ngữ pháp và ý nghĩa — bẫy kinh điển của HSK 6!',
+    comparison: [
+      {
+        word: '反映',
+        focus: 'Động từ: Phản ánh sự thật/bản chất; báo cáo tình hình/ý kiến lên cấp trên.',
+        collocations: ['反映情况', '反映问题', '反映意见', '反映现实'],
+        example: '这部纪录片真实地反映了当代年轻人的生活压力。',
+      },
+      {
+        word: '反应',
+        focus: 'Danh từ / Động từ: Phản ứng (cơ thể, tâm lý, hóa học) trước một kích thích.',
+        collocations: ['化学反应', '过敏反应', '反应迅速', '毫无反应'],
+        example: '听到这个突发消息，大家的第一反应都是惊讶。',
+      },
+    ],
+    quiz: {
+      sentence: '居民们多次向社区居委会_____小区夜间噪音扰民的问题。',
+      options: ['反映', '反应'],
+      answer: 0,
+      explanation: 'Báo cáo/phản ánh vấn đề lên cấp trên dùng 反映 (反映问题).',
+    },
+  },
+  {
+    id: 's3',
+    pair: ['维护', '维持'],
+    pinyins: ['wéi hù', 'wéi chí'],
+    hanViets: ['Duy hộ', 'Duy trì'],
+    summary: 'Đều có nghĩa "giữ gìn", nhưng một bên nhấn mạnh "bảo vệ khỏi bị xâm hại", bên kia nhấn mạnh "giữ nguyên trạng thái tiếp diễn".',
+    comparison: [
+      {
+        word: '维护',
+        focus: 'Bảo vệ, giữ gìn quyền lợi, hòa bình, trật tự, danh dự, bảo trì hệ thống.',
+        collocations: ['维护权益', '维护和平', '维护稳定', '系统维护'],
+        example: '每个公民都有责任维护公共场所的秩序。',
+      },
+      {
+        word: '维持',
+        focus: 'Duy trì để tiếp tục tồn tại, giữ nguyên hiện trạng (cuộc sống, quan hệ, trật tự tạm thời).',
+        collocations: ['维持生计', '维持现状', '维持关系', '维持原判'],
+        example: '在经济困难时期，小店勉强维持着基本运转。',
+      },
+    ],
+    quiz: {
+      sentence: '在物价上涨的背景下，单靠微薄的兼职收入很难_____一家人的基本生活。',
+      options: ['维护', '维持'],
+      answer: 1,
+      explanation: 'Duy trì sinh kế/cuộc sống tiếp diễn → dùng 维持 (维持生活/维持生计).',
+    },
+  },
+  {
+    id: 's4',
+    pair: ['启发', '启示'],
+    pinyins: ['qǐ fā', 'qǐ shì'],
+    hanViets: ['Khởi phát', 'Khởi thị'],
+    summary: 'Đều liên quan đến việc gợi mở tư duy, nhưng 启发 thiên về hành động gợi ý, 启示 thiên về bài học/điều rút ra.',
+    comparison: [
+      {
+        word: '启发',
+        focus: 'Động từ / Danh từ: Gợi mở, khơi gợi suy nghĩ (thường có đối tượng cụ thể được gợi mở).',
+        collocations: ['启发思考', '启发学生', '深受启发', '很有启发'],
+        example: '老师的这番话给了我很大的启发。',
+      },
+      {
+        word: '启示',
+        focus: 'Danh từ / Động từ: Điều gợi mở, bài học sâu sắc rút ra từ sự việc, lịch sử, tự nhiên.',
+        collocations: ['历史启示', '获得启示', '重要启示', '给人启示'],
+        example: '大自然的生态循环带给人类许多宝贵的启示。',
+      },
+    ],
+    quiz: {
+      sentence: '这堂课上，教授并没有直接给出答案，而是通过连续提问_____学生独立思考。',
+      options: ['启发', '启示'],
+      answer: 0,
+      explanation: 'Cấu trúc "启发 + người + làm gì" (khơi gợi học sinh tự suy nghĩ) → bắt buộc dùng 启发.',
+    },
+  },
+  {
+    id: 's5',
+    pair: ['克服', '征服'],
+    pinyins: ['kè fú', 'zhēng fú'],
+    hanViets: ['Khắc phục', 'Chinh phục'],
+    summary: 'Cùng có nghĩa vượt qua, chiến thắng, nhưng đối tượng hoàn toàn khác biệt.',
+    comparison: [
+      {
+        word: '克服',
+        focus: 'Khắc phục khó khăn, khuyết điểm, trở ngại, nỗi sợ (thường hướng nội hoặc trở ngại khách quan).',
+        collocations: ['克服困难', '克服缺点', '克服恐惧', '克服心理障碍'],
+        example: '只有勇于克服自身的懒惰，才能取得长足进步。',
+      },
+      {
+        word: '征服',
+        focus: 'Chinh phục thiên nhiên, đỉnh núi, lòng người, đối thủ (thường mang sắc thái khuất phục).',
+        collocations: ['征服自然', '征服观众', '征服珠峰', '征服人心'],
+        example: '她用极具感染力的歌声瞬间征服了全场观众。',
+      },
+    ],
+    quiz: {
+      sentence: '这位年轻钢琴家凭借炉火纯青的技艺，彻底_____了挑剔的欧洲乐评人。',
+      options: ['克服', '征服'],
+      answer: 1,
+      explanation: 'Chinh phục người nghe / nhà phê bình → dùng 征服.',
+    },
+  },
+  {
+    id: 's6',
+    pair: ['偶尔', '偶然'],
+    pinyins: ['ǒu ěr', 'ǒu rán'],
+    hanViets: ['Ngẫu nhĩ', 'Ngẫu nhiên'],
+    summary: 'Cặp phó từ/tính từ gây nhầm lẫn nhiều nhất: một bên chỉ tần suất (thỉnh thoảng), bên kia chỉ tính chất (tình cờ).',
+    comparison: [
+      {
+        word: '偶尔',
+        focus: 'Phó từ: Thỉnh thoảng, ít khi (trái nghĩa với 经常). Không làm định ngữ trước danh từ.',
+        collocations: ['偶尔见面', '偶尔迟到', '偶尔去一次'],
+        example: '我平时很少喝咖啡，只是加班时偶尔喝一杯。',
+      },
+      {
+        word: '偶然',
+        focus: 'Tính từ: Tình cờ, ngẫu nhiên, bất ngờ (trái nghĩa với 必然). Làm được định ngữ (偶然的机会).',
+        collocations: ['偶然机会', '偶然发现', '并非偶然', '偶然性'],
+        example: '一次偶然的相遇，改变了他们俩后半生的轨迹。',
+      },
+    ],
+    quiz: {
+      sentence: '科学史上许多重大突破，往往源于科学家在实验中的一次_____发现。',
+      options: ['偶尔', '偶然'],
+      answer: 1,
+      explanation: 'Đứng trước danh từ 发现 làm định ngữ, mang nghĩa "tình cờ/ngẫu nhiên" → chọn 偶然.',
+    },
+  },
+  {
+    id: 's7',
+    pair: ['严厉', '严格'],
+    pinyins: ['yán lì', 'yán gé'],
+    hanViets: ['Nghiêm lệ', 'Nghiêm cách'],
+    summary: 'Đều là "nghiêm", nhưng 严厉 mang sắc thái gay gắt/trừng phạt, 严格 mang sắc thái chuẩn mực/chặt chẽ.',
+    comparison: [
+      {
+        word: '严厉',
+        focus: 'Nghiêm khắc gay gắt, quyết liệt (thường đi với phê bình, trừng phạt, ánh mắt, giọng điệu).',
+        collocations: ['严厉批评', '严厉打击', '严厉惩罚', '神色严厉'],
+        example: '警方正开展专项行动，严厉打击电信网络诈骗。',
+      },
+      {
+        word: '严格',
+        focus: 'Nghiêm ngặt, chặt chẽ theo tiêu chuẩn, quy định, yêu cầu.',
+        collocations: ['严格要求', '严格遵守', '严格控制', '严格把关'],
+        example: '每一批出厂药品都必须经过严格的质量检测。',
+      },
+    ],
+    quiz: {
+      sentence: '食品安全关乎民生，有关部门必须对生产环节进行_____把关。',
+      options: ['严厉', '严格'],
+      answer: 1,
+      explanation: 'Kiểm soát chặt chẽ theo tiêu chuẩn (把关) → dùng 严格.',
+    },
+  },
+  {
+    id: 's8',
+    pair: ['居然', '果然'],
+    pinyins: ['jū rán', 'guǒ rán'],
+    hanViets: ['Cư nhiên', 'Quả nhiên'],
+    summary: 'Phó từ ngữ khí: 居然 biểu thị bất ngờ ngoài dự đoán, 果然 biểu thị đúng như dự đoán.',
+    comparison: [
+      {
+        word: '居然',
+        focus: 'Không ngờ lại, vậy mà lại (trái với dự đoán ban đầu, mang sắc thái kinh ngạc).',
+        collocations: ['居然不知道', '居然成功了', '他居然来了'],
+        example: '这么难的一道压轴题，他居然只用了三分钟就解出来了。',
+      },
+      {
+        word: '果然',
+        focus: 'Quả nhiên, đúng như dự đoán (khớp với những gì đã nói hoặc đoán trước).',
+        collocations: ['果然如此', '果然下雨了', '名不虚传、果然...'],
+        example: '天气预报说傍晚有雷阵雨，到了五点天果然暗了下来。',
+      },
+    ],
+    quiz: {
+      sentence: '大家原本以为这支弱旅会被淘汰，没想到他们_____一路过关斩将夺得了冠军。',
+      options: ['居然', '果然'],
+      answer: 0,
+      explanation: 'Kết quả trái ngược hoàn toàn với dự đoán ban đầu (原本以为...没想到...) → chọn 居然.',
+    },
+  },
+];
