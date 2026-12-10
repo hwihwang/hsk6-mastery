@@ -22,6 +22,7 @@ import {
 import { HSK6_BOOKS, TEXTBOOK_LESSONS } from '../data/textbookLessons';
 import { countChineseChars } from '../utils/storage';
 import { speakChinese, stopSpeaking } from '../utils/tts';
+import MatchGame from './MatchGame';
 
 const LESSON_TABS = [
   { id: 'vocab', label: '1. Từ mới & Khởi động (生词)', icon: Layers },
@@ -470,12 +471,22 @@ export default function TextbookModule({
                 Bảng từ mới
               </button>
               <button className={`tab-btn ${vocabView === 'cards' ? 'active' : ''}`} onClick={() => setVocabView('cards')}>
-                Học Flashcard bài này
+                Flashcard bài này
+              </button>
+              <button className={`tab-btn ${vocabView === 'match' ? 'active' : ''}`} onClick={() => setVocabView('match')}>
+                Ghép thẻ Quizlet
               </button>
             </div>
           </div>
 
-          {vocabView === 'list' ? (
+          {vocabView === 'match' ? (
+            <MatchGame
+              words={lesson.vocab}
+              deckKey={`textbook-${lesson.id}`}
+              deckTitle={`Bài ${lesson.number}: ${lesson.titleZh} (${lesson.titleVi})`}
+              onAddXp={onAddXp}
+            />
+          ) : vocabView === 'list' ? (
             <div className="grid-2">
               {lesson.vocab.map((w, i) => {
                 const level = progress.srs[w.id]?.level || 0;

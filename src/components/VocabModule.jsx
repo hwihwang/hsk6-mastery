@@ -11,6 +11,7 @@ import {
 import { VOCAB_DATA, VOCAB_TOPICS } from '../data/vocab';
 import { TEXTBOOK_LESSONS } from '../data/textbookLessons';
 import { speakChinese } from '../utils/tts';
+import MatchGame from './MatchGame';
 
 const LESSON_VOCAB = TEXTBOOK_LESSONS.flatMap((lesson) =>
   lesson.vocab.map((w) => ({
@@ -179,6 +180,9 @@ export default function VocabModule({
           </button>
           <button className={`tab-btn ${subTab === 'quiz' ? 'active' : ''}`} onClick={() => setSubTab('quiz')}>
             Luyện phản xạ
+          </button>
+          <button className={`tab-btn ${subTab === 'match' ? 'active' : ''}`} onClick={() => setSubTab('match')}>
+            Ghép thẻ Quizlet
           </button>
         </div>
       </div>
@@ -515,6 +519,15 @@ export default function VocabModule({
             )}
           </div>
         </div>
+      )}
+      {/* TAB 4: QUIZLET MATCH GAME */}
+      {subTab === 'match' && (
+        <MatchGame
+          words={filteredVocab}
+          deckKey={`vocab-${selectedTopic}-${onlyBookmarked ? 'bm' : 'all'}`}
+          deckTitle={onlyBookmarked ? `Từ đã lưu (${selectedTopic})` : `Bộ từ: ${selectedTopic}`}
+          onAddXp={onAddXp}
+        />
       )}
     </div>
   );
