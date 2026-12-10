@@ -35,8 +35,8 @@ export default function Dashboard({ progress, onNavigate }) {
   const quickActions = [
     {
       id: 'textbook',
-      title: 'Giáo trình chuẩn HSK 6 (Trọn bộ 20 bài)',
-      desc: `Học đầy đủ 20 bài HSK 6 Thượng (5 Đơn nguyên): Từ mới, Bài khóa, Ngữ pháp & 4 dạng Bài tập chuẩn sách`,
+      title: 'Giáo trình chuẩn HSK 6 Thượng & Hạ (40 bài)',
+      desc: `Bám sát 2 sách PDF chính thức: Quyển 6上 (Bài 1–20) & Quyển 6下 (Bài 21–40), đủ 生词, 课文, 注释, 词语辨析 & 练习`,
       badge: 'Học chính',
       icon: BookOpen,
       color: 'var(--primary)',
